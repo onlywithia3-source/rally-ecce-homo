@@ -23,10 +23,14 @@ Física del coche
 
 Texturas
   Poly Haven, CC0. https://polyhaven.com
-  ambientCG, CC0 (hojas, asfalto, hormigón y enlucido). https://ambientcg.com
+  ambientCG, CC0 (hojas, asfalto, hormigón, enlucido, tela, cuero y metal). https://ambientcg.com
+
+Manos del piloto y del copiloto
+  Guantes de Godot XR Tools, modelos CC0 de DigitalN8m4r3 (Miodrag Sejic).
+  https://github.com/GodotVR/godot-xr-tools
 
 Motor
   Godot Engine 4.7.2, licencia MIT. https://godotengine.org/license
 
-Ermita, hierba, sonidos y programación: hechos para este juego.
+Interior del coche, ermita, hierba, sonidos y programación: hechos para este juego.
 Este juego no tiene relación con ninguna marca de coches ni con los organismos citados.
