@@ -1,0 +1,30 @@
+# Rally Ecce Homo
+
+Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con un coche de los 80. Para Windows, gratis.
+
+**[Descargar el juego (.zip, 307 MB)](https://github.com/onlywithia3-source/rally-ecce-homo/releases/latest/download/RallyEcceHomo.zip)**
+
+![Capturas del juego](captura.jpg)
+
+## Cómo jugar
+
+1. Descarga el .zip, haz clic derecho sobre él y elige «Extraer todo».
+2. Entra en la carpeta `RallyEcceHomo` y haz doble clic en `RallyEcceHomo.exe`.
+3. Si Windows muestra un aviso azul, es porque el juego es casero y no lleva firma digital. Pulsa «Más información» y «Ejecutar de todas formas».
+
+Necesita Windows 10 u 11 de 64 bits y una tarjeta gráfica compatible con Vulkan. Si va lento, baja los gráficos en el menú.
+
+| | Teclado | Mando |
+|---|---|---|
+| Acelerar | W o flecha arriba | Gatillo derecho |
+| Frenar y marcha atrás | S o flecha abajo | Gatillo izquierdo |
+| Girar | A y D, o flechas | Stick izquierdo |
+| Freno de mano | Espacio | A |
+| Cámara | C | B |
+| Volver al camino | R (+10 s) | X |
+| Pausa y ajustes | Esc | Start |
+
+## Créditos
+
+Los autores y las licencias del coche, los mapas, las texturas y los programas usados están en [CREDITOS.txt](CREDITOS.txt).
+Mapas: © colaboradores de OpenStreetMap (ODbL), Instituto Geográfico Nacional y Catastro (CC BY 4.0). Coche: Daniel Zhabotinsky (CC BY 4.0).

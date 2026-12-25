@@ -1,0 +1,32 @@
+﻿RALLY ECCE HOMO - CRÉDITOS Y LICENCIAS
+
+Coche
+  "Generic Group B Hatchback", de Daniel Zhabotinsky, CC BY 4.0.
+  https://sketchfab.com/3d-models/generic-group-b-hatchback-d78bdfc34e024ac7926853f9ae863190
+  https://creativecommons.org/licenses/by/4.0/
+  Cambios: escala, materiales, colores de la pintura, dorsal y ruedas separadas.
+  Copia descargada de Objaverse (Allen Institute for AI).
+
+Mapas
+  Trazado y caminos: © colaboradores de OpenStreetMap, ODbL 1.0. https://www.openstreetmap.org/copyright
+  Foto aérea PNOA y relieve MDT: © Instituto Geográfico Nacional, CC BY 4.0.
+  Edificios: © Dirección General del Catastro, CC BY 4.0.
+  Cambios: datos recortados y convertidos en terreno, camino y edificios 3D.
+
+Física del coche
+  Godot Easy Vehicle Physics, licencia MIT (texto en LICENCIA-GEVP.txt). Con cambios en el cambio automático.
+
+Árboles, cielo y desenfoque
+  Cosmo Tree Gen, Sky3D, Godot Motion Blur y Easy Compositor, licencia MIT (textos en LICENCIAS-GRAFICOS.txt).
+  Dentro de Sky3D: panorama de la Vía Láctea de ESO/S. Brunier, CC BY 4.0, original y modificado
+  (https://www.eso.org/public/images/eso0932a/), y mapa de la luna (texto en LICENCIAS-GRAFICOS.txt).
+
+Texturas
+  Poly Haven, CC0. https://polyhaven.com
+  ambientCG, CC0 (hojas, asfalto, hormigón y enlucido). https://ambientcg.com
+
+Motor
+  Godot Engine 4.7.2, licencia MIT. https://godotengine.org/license
+
+Ermita, hierba, sonidos y programación: hechos para este juego.
+Este juego no tiene relación con ninguna marca de coches ni con los organismos citados.
