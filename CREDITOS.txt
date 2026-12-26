@@ -29,7 +29,7 @@ Física del coche
   Dentro de Sky3D: panorama de la Vía Láctea de ESO/S. Brunier, CC BY 4.0, original y modificado
   (https://www.eso.org/public/images/eso0932a/), y mapa de la luna (texto en LICENCIAS-GRAFICOS.txt).
 
-Texturas
+Texturas y cielos
   Poly Haven, CC0. https://polyhaven.com
   ambientCG, CC0 (hojas, asfalto, hormigón, enlucido, tela, cuero y metal). https://ambientcg.com
 
