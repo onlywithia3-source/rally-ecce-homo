@@ -2,7 +2,7 @@
 
 Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con un coche de rally de los 80 o un GT3. Para Windows, gratis.
 
-**[Descargar el juego (.zip, 337 MB)](https://github.com/onlywithia3-source/rally-ecce-homo/releases/latest/download/RallyEcceHomo.zip)**
+**[Descargar el juego (.zip, 353 MB)](https://github.com/onlywithia3-source/rally-ecce-homo/releases/latest/download/RallyEcceHomo.zip)**
 
 <p align="center">
   <a href="https://github.com/onlywithia3-source/rally-ecce-homo/raw/main/promo/ver.mp4"><img src="promo/portada.webp" width="300" alt="Vídeo promocional: el coche pasa por la curva de la ermita al atardecer"></a>
@@ -15,6 +15,20 @@ Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con un coche d
 ![Captura del juego en el Camí de l'Ecce Homo](captura.jpg)
 
 ![Vista desde dentro del coche, persiguiendo al fantasma de la mejor vuelta](captura-interior.jpg)
+
+## Novedades de la versión 7
+
+- Las casas y las naves del camino, desde la salida hasta la ermita, están rehechas una a una mirando fotos reales: forma, colores, vallas, rejas y portones. Los rótulos de las naves son inventados.
+- Está el colegio de la primera curva, con su patio y sus toldos de colores.
+- Meta nueva: arco, línea de cuadros, vallas, banderas, balas de paja y confeti.
+- Después de la meta te espera un control de la Guardia Civil, de broma.
+- La conducción es la misma y tus tiempos se conservan.
+
+![Las naves del principio del camino](captura-naves.jpg)
+
+![La meta nueva](captura-meta.jpg)
+
+![El control después de la meta](captura-control.jpg)
 
 ## Novedades de la versión 6
 

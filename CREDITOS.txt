@@ -33,6 +33,9 @@ Texturas
   Poly Haven, CC0. https://polyhaven.com
   ambientCG, CC0 (hojas, asfalto, hormigón, enlucido, tela, cuero y metal). https://ambientcg.com
 
+Guardia del control de meta
+  Figura, ropa y pelo de MakeHuman, CC0. http://www.makehumancommunity.org
+
 Manos del piloto y del copiloto
   Guantes de Godot XR Tools, modelos CC0 de DigitalN8m4r3 (Miodrag Sejic).
   https://github.com/GodotVR/godot-xr-tools
@@ -40,5 +43,6 @@ Manos del piloto y del copiloto
 Motor
   Godot Engine 4.7.2, licencia MIT. https://godotengine.org/license
 
-Interior de los dos coches, ermita, hierba, sonidos y programación: hechos para este juego.
+Casas y naves del camino, meta, interior de los dos coches, ermita, hierba, sonidos y programación: hechos para este juego.
+Los rótulos de las naves son inventados. El control de la Guardia Civil es una broma, no es oficial.
 Este juego no tiene relación con ninguna marca de coches ni con los organismos citados.
