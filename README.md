@@ -22,6 +22,7 @@ Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con un coche d
 - Al darle a «Correr» eliges coche, y puedes verlo por fuera y por dentro antes de salir.
 - Cada coche tiene su tabla de tiempos y su fantasma. Los tiempos que ya tenías se conservan.
 - El menú principal tiene ahora cuatro opciones. Todo lo demás está en «Ajustes».
+- Versión 6.1: arreglado un fallo que a veces tapaba la vista desde dentro del GT3 al acelerar.
 
 ![Pantalla para elegir coche](captura-coches.jpg)
 
