@@ -23,6 +23,7 @@ Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con un coche d
 - Cada coche tiene su tabla de tiempos y su fantasma. Los tiempos que ya tenías se conservan.
 - El menú principal tiene ahora cuatro opciones. Todo lo demás está en «Ajustes».
 - Versión 6.1: arreglado un fallo que a veces tapaba la vista desde dentro del GT3 al acelerar.
+- Versión 6.2: fuerza en el volante, con intensidad ajustable. Se nota en las curvas, los baches y los golpes.
 
 ![Pantalla para elegir coche](captura-coches.jpg)
 
@@ -32,7 +33,7 @@ Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con un coche d
 
 ### Volante y pedales
 
-Funciona con volantes y pedales de cualquier marca que Windows reconozca, aunque vayan en USB distintos: giro, gas, freno, embrague, levas, palanca en H y freno de mano. Todavía no hace fuerza. Se ha probado con un volante simulado: si tienes uno de verdad, [cuéntanos cómo te va](https://github.com/onlywithia3-source/rally-ecce-homo/issues) y pega lo que copia el botón «Copiar los datos del volante».
+Funciona con volantes y pedales de cualquier marca que Windows reconozca, aunque vayan en USB distintos: giro, gas, freno, embrague, levas, palanca en H y freno de mano. Si tu volante tiene fuerza, elige «Probar la fuerza» en esa pantalla, suelta el volante y aparta las manos: hasta que no lo hagas, no se activa. Se ha probado con un volante simulado: si tienes uno de verdad, [cuéntanos cómo te va](https://github.com/onlywithia3-source/rally-ecce-homo/issues) y pega lo que copia el botón «Copiar los datos del volante».
 
 ![Pantalla para configurar el volante y los pedales](captura-volante.jpg)
 
@@ -60,4 +61,4 @@ Necesita Windows 10 u 11 de 64 bits y una tarjeta gráfica compatible con Vulkan
 ## Créditos
 
 Los autores y las licencias de los coches, los mapas, las texturas y los programas usados están en [CREDITOS.txt](CREDITOS.txt).
-Mapas: © colaboradores de OpenStreetMap (ODbL), Instituto Geográfico Nacional y Catastro (CC BY 4.0). Coche de rally: Daniel Zhabotinsky (CC BY 4.0). Carrocería del GT3: basada en un modelo de ollitei (CC BY 4.0), con cambios.
+Mapas: © colaboradores de OpenStreetMap (ODbL), Instituto Geográfico Nacional y Catastro (CC BY 4.0). Coche de rally: Daniel Zhabotinsky (CC BY 4.0). Carrocería del GT3: basada en un modelo de ollitei (CC BY 4.0), con cambios. Fuerza en el volante: [godot-wheel-ffb](https://github.com/yugovic/godot-wheel-ffb), de yugovic (MIT).

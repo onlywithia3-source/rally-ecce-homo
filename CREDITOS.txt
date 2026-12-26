@@ -22,6 +22,7 @@ Mapas
 
 Física del coche
   Godot Easy Vehicle Physics, licencia MIT (texto en LICENCIA-GEVP.txt). Con cambios en el cambio automático.
+  Fuerza en el volante: godot-wheel-ffb, de yugovic, licencia MIT (texto en LICENCIA-VOLANTE.txt).
 
 Árboles, cielo y desenfoque
   Cosmo Tree Gen, Sky3D, Godot Motion Blur y Easy Compositor, licencia MIT (textos en LICENCIAS-GRAFICOS.txt).
