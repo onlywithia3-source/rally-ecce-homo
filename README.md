@@ -2,7 +2,7 @@
 
 Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con un coche de rally de los 80 o un GT3. Para Windows, gratis.
 
-**[Descargar el juego (.zip, 382 MB)](https://github.com/onlywithia3-source/rally-ecce-homo/releases/latest/download/RallyEcceHomo.zip)**
+**[Descargar el juego (.zip, 384 MB)](https://github.com/onlywithia3-source/rally-ecce-homo/releases/latest/download/RallyEcceHomo.zip)**
 
 <p align="center">
   <a href="https://github.com/onlywithia3-source/rally-ecce-homo/raw/main/promo/ver.mp4"><img src="promo/portada.webp" width="300" alt="Vídeo promocional: el coche pasa por la curva de la ermita al atardecer"></a>
@@ -24,6 +24,7 @@ Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con un coche d
 - Después de la meta te espera un control de la Guardia Civil, de broma.
 - La conducción es la misma y tus tiempos se conservan.
 - Versión 7.1: cielos hechos con fotos reales, luz más natural y asfalto con más detalle.
+- Versión 7.2: naranjos con hojas y naranjas más reales, y paredes con marcas de lluvia y de suciedad.
 
 ![Las naves del principio del camino](captura-naves.jpg)
 
