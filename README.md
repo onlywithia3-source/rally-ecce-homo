@@ -16,11 +16,15 @@ Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con un coche d
 
 ![Vista desde dentro del coche, persiguiendo al fantasma de la mejor vuelta](captura-interior.jpg)
 
-## Novedades de la versión 4
+## Novedades de la versión 5
 
-- Cámara desde dentro, con interior de rally: jaula, baquets, arneses, relojes que marcan de verdad, volante con las manos del piloto, copiloto con sus notas y retrovisor.
-- Fantasma de tu mejor vuelta más claro, con la diferencia en directo.
-- Tabla con tus diez mejores tiempos, guardada en tu PC.
+- Volante y pedales de cualquier marca: giro, gas, freno, embrague, levas, palanca en H y freno de mano, aunque vayan en USB distintos.
+- Pantalla para configurarlo paso a paso, con lo que lee el juego en directo.
+- El coche ya se para bien después de la meta.
+
+El volante todavía no hace fuerza. Se ha probado con un volante simulado: si tienes uno de verdad, [cuéntanos cómo te va](https://github.com/onlywithia3-source/rally-ecce-homo/issues) y pega lo que copia el botón «Copiar los datos del volante».
+
+![Pantalla para configurar el volante y los pedales](captura-volante.jpg)
 
 ## Cómo jugar
 
@@ -40,6 +44,8 @@ Necesita Windows 10 u 11 de 64 bits y una tarjeta gráfica compatible con Vulkan
 | Mirar a los lados | Z y X | Stick derecho |
 | Volver al camino | R (+10 s) | X |
 | Pausa y ajustes | Esc | Start |
+
+**Con volante:** enchúfalo antes de abrir el juego y, en el menú, entra en «Volante y pedales» y elige «Configurar paso a paso». Los tiempos y récords de versiones anteriores no se pierden.
 
 ## Créditos
 
