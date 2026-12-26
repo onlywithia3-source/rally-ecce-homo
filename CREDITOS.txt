@@ -1,11 +1,18 @@
 ﻿RALLY ECCE HOMO - CRÉDITOS Y LICENCIAS
 
-Coche
+Coche de rally
   "Generic Group B Hatchback", de Daniel Zhabotinsky, CC BY 4.0.
   https://sketchfab.com/3d-models/generic-group-b-hatchback-d78bdfc34e024ac7926853f9ae863190
   https://creativecommons.org/licenses/by/4.0/
   Cambios: escala, materiales, colores de la pintura, dorsal y ruedas separadas.
   Copia descargada de Objaverse (Allen Institute for AI).
+
+Coche GT3
+  Carrocería basada en "Fictional supercar - V12 Goblin", de ollitei (Olli Teittinen), CC BY 4.0.
+  https://sketchfab.com/3d-models/fictional-supercar-v12-goblin-0a20e49ad5774d778567cb5c3f345786
+  https://creativecommons.org/licenses/by/4.0/
+  Cambios: proporciones, escudos y matrícula quitados, pintura y dorsal nuevos, y añadidos alerón, divisor,
+  aletas, faldones, difusor y otras piezas de carreras. Copia descargada de Objaverse (Allen Institute for AI).
 
 Mapas
   Trazado y caminos: © colaboradores de OpenStreetMap, ODbL 1.0. https://www.openstreetmap.org/copyright
@@ -32,5 +39,5 @@ Manos del piloto y del copiloto
 Motor
   Godot Engine 4.7.2, licencia MIT. https://godotengine.org/license
 
-Interior del coche, ermita, hierba, sonidos y programación: hechos para este juego.
+Interior de los dos coches, ermita, hierba, sonidos y programación: hechos para este juego.
 Este juego no tiene relación con ninguna marca de coches ni con los organismos citados.
