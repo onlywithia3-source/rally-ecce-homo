@@ -26,6 +26,7 @@ Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con un coche d
 - Versión 7.1: cielos hechos con fotos reales, luz más natural y asfalto con más detalle.
 - Versión 7.2: naranjos con hojas y naranjas más reales, y paredes con marcas de lluvia y de suciedad.
 - Versión 7.3: arreglada la fuerza en volantes potentes (direct drive), que se balanceaban solos en las rectas. El GT3 frena el doble. El juego ya no se cierra al llegar a la meta ni se cuelga por la voz del copiloto, que se ha quitado de momento.
+- Versión 7.4: los naranjos ya no se meten en el camino, y el juego avisa cuando hay una versión nueva y se actualiza solo desde el menú. Lleva preparada la clasificación mundial, que se encenderá más adelante sin tener que descargar nada.
 
 ![Las naves del principio del camino](captura-naves.jpg)
 
