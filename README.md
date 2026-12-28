@@ -22,7 +22,7 @@ Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con tres coche
 - Está el colegio de la primera curva, con su patio y sus toldos de colores.
 - Meta nueva: arco, línea de cuadros, vallas, banderas, balas de paja y confeti.
 - Después de la meta te espera un control de la Guardia Civil, de broma.
-- La conducción es la misma y tus tiempos se conservan.
+- Tus tiempos se conservan.
 - Versión 7.1: cielos hechos con fotos reales, luz más natural y asfalto con más detalle.
 - Versión 7.2: naranjos con hojas y naranjas más reales, y paredes con marcas de lluvia y de suciedad.
 - Versión 7.3: arreglada la fuerza en volantes potentes (direct drive), que se balanceaban solos en las rectas. El GT3 frena el doble. El juego ya no se cierra al llegar a la meta ni se cuelga por la voz del copiloto, que se ha quitado de momento.
@@ -33,6 +33,7 @@ Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con tres coche
 - Versión 7.8: el rally del 2000, mucho más detallado: faros y pilotos con su interior, antinieblas, intercooler, rejillas, tornillería, llantas con polvo de freno e interior mejorado.
 - Versión 7.9: el campo rehecho: naranjos nuevos, hierbas con vinagrella amarilla, naranjas caídas, árboles grandes, setos, suelo, orillas del asfalto y postes de madera.
 - Versión 8.0: sol que se ve en el aire por la tarde, asfalto mojado con charcos en el día nublado, polvo, gravilla y hojas que saltan en las orillas, y color propio para cada hora.
+- Versión 9.0: conducción nueva en los tres coches. Las ruedas avisan antes de perder agarre y puedes recuperar el coche con contravolante, el peso se mueve al frenar y al soltar gas, el turbo empuja con retraso, y el asfalto seco, el mojado y la tierra agarran distinto. Frenan mucho más. Tus tiempos se conservan.
 
 ![La tarde, con el sol en el aire](captura-tarde.jpg)
 
