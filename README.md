@@ -30,6 +30,7 @@ Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con tres coche
 - Versión 7.5: piloto y copiloto nuevos en los dos coches, con cara, mono, casco y arnés. El ratón ya funciona: en los menús señala y pulsa, y en carrera mueve la cámara.
 - Versión 7.6: los dos coches se ven mucho más reales. La pintura refleja el camino, y tienen neumáticos, llantas, faros, remaches y pegatinas nuevas.
 - Versión 7.7: coche nuevo, un rally del 2000 con turbo, tracción a las cuatro ruedas y seis marchas. Tiene interior, sonido, tabla de tiempos y clasificación mundial propios.
+- Versión 7.8: el rally del 2000, mucho más detallado: faros y pilotos con su interior, antinieblas, intercooler, rejillas, tornillería, llantas con polvo de freno e interior mejorado.
 
 ![Los tres coches](captura-coches.jpg)
 
