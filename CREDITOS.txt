@@ -14,6 +14,10 @@ Coche GT3
   Cambios: proporciones, escudos y matrícula quitados, pintura y dorsal nuevos, y añadidos alerón, divisor,
   aletas, faldones, difusor y otras piezas de carreras. Copia descargada de Objaverse (Allen Institute for AI).
 
+Coche de rally del 2000
+  Carrocería, interior y sonido hechos desde cero para este juego. Diseño propio, inspirado en las berlinas
+  de rally con turbo y tracción total de hacia el año 2000. Sin logotipos ni patrocinadores reales.
+
 Mapas
   Trazado y caminos: © colaboradores de OpenStreetMap, ODbL 1.0. https://www.openstreetmap.org/copyright
   Foto aérea PNOA y relieve MDT: © Instituto Geográfico Nacional, CC BY 4.0.

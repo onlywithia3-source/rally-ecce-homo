@@ -1,6 +1,6 @@
 // Clasificación mundial del Rally Ecce Homo. Guarda, por jugador y coche, solo su mejor tiempo.
 // De cada jugador solo hay un apodo y una clave al azar (guardada cifrada): ni correo, ni dirección IP.
-const COCHES = ["rally", "gt3"], MIN = 60000, MAX = 1800000;
+const COCHES = ["rally", "evo", "gt3"], MIN = 60000, MAX = 1800000;
 const res = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
 const hash = async s => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode("rally:" + s)))].map(b => b.toString(16).padStart(2, "0")).join("");
 export const limpia = s => typeof s === "string" ? s.normalize("NFC").replace(/[^\p{L}\p{N} ._-]/gu, "").replace(/\s+/g, " ").trim().slice(0, 16) : "";
