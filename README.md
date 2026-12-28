@@ -2,7 +2,7 @@
 
 Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con un coche de rally de los 80 o un GT3. Para Windows, gratis.
 
-**[Descargar el juego (.zip, 326 MB)](https://github.com/onlywithia3-source/rally-ecce-homo/releases/latest/download/RallyEcceHomo.zip)**
+**[Descargar el juego (.zip, 347 MB)](https://github.com/onlywithia3-source/rally-ecce-homo/releases/latest/download/RallyEcceHomo.zip)**
 
 <p align="center">
   <a href="https://github.com/onlywithia3-source/rally-ecce-homo/raw/main/promo/ver.mp4"><img src="promo/portada.webp" width="300" alt="Vídeo promocional: el coche pasa por la curva de la ermita al atardecer"></a>
@@ -28,6 +28,9 @@ Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con un coche d
 - Versión 7.3: arreglada la fuerza en volantes potentes (direct drive), que se balanceaban solos en las rectas. El GT3 frena el doble. El juego ya no se cierra al llegar a la meta ni se cuelga por la voz del copiloto, que se ha quitado de momento.
 - Versión 7.4: los naranjos ya no se meten en el camino, y el juego avisa cuando hay una versión nueva y se actualiza solo desde el menú. Estrena la clasificación mundial: en «Tabla de tiempos», pulsa N para poner tu nombre y competir. Solo se envían ese nombre y los datos de tu mejor vuelta.
 - Versión 7.5: piloto y copiloto nuevos en los dos coches, con cara, mono, casco y arnés. El ratón ya funciona: en los menús señala y pulsa, y en carrera mueve la cámara.
+- Versión 7.6: los dos coches se ven mucho más reales. La pintura refleja el camino, y tienen neumáticos, llantas, faros, remaches y pegatinas nuevas.
+
+![Los dos coches](captura-coches.jpg)
 
 ![El piloto y el copiloto nuevos](captura-equipo.jpg)
 
