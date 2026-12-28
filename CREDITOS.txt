@@ -35,6 +35,7 @@ Física del coche
 
 Texturas y cielos
   Poly Haven, CC0. https://polyhaven.com
+  Hierbas, vinagrella y malas hierbas: modelos de plantas de Poly Haven, CC0.
   ambientCG, CC0 (hojas, asfalto, hormigón, enlucido, tela, cuero y metal). https://ambientcg.com
 
 Guardia del control de meta

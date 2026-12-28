@@ -31,6 +31,9 @@ Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con tres coche
 - Versión 7.6: los dos coches se ven mucho más reales. La pintura refleja el camino, y tienen neumáticos, llantas, faros, remaches y pegatinas nuevas.
 - Versión 7.7: coche nuevo, un rally del 2000 con turbo, tracción a las cuatro ruedas y seis marchas. Tiene interior, sonido, tabla de tiempos y clasificación mundial propios.
 - Versión 7.8: el rally del 2000, mucho más detallado: faros y pilotos con su interior, antinieblas, intercooler, rejillas, tornillería, llantas con polvo de freno e interior mejorado.
+- Versión 7.9: el campo rehecho: naranjos nuevos, hierbas con vinagrella amarilla, naranjas caídas, árboles grandes, setos, suelo, orillas del asfalto y postes de madera.
+
+![Los naranjos nuevos](captura-naranjos.jpg)
 
 ![Los tres coches](captura-coches.jpg)
 
