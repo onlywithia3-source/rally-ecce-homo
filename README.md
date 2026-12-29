@@ -35,6 +35,7 @@ Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con tres coche
 - Versión 8.0: sol que se ve en el aire por la tarde, asfalto mojado con charcos en el día nublado, polvo, gravilla y hojas que saltan en las orillas, y color propio para cada hora.
 - Versión 9.0: conducción nueva en los tres coches. Las ruedas avisan antes de perder agarre y puedes recuperar el coche con contravolante, el peso se mueve al frenar y al soltar gas, el turbo empuja con retraso, y el asfalto seco, el mojado y la tierra agarran distinto. Frenan mucho más. Tus tiempos se conservan.
 - Versión 9.1: música en los menús, y el motor ya no se oye hasta que vas a correr. En «Ajustes» hay un apartado de sonido para cambiar el volumen general, la música, el motor y los efectos, también en mitad de la carrera.
+- Versión 9.2: la entrada al puerto, después de la meta, rehecha. Las 102 casas que rodean el final tienen su planta, su forma y sus colores, según el Catastro, con sus vallas, calles, aceras y pasos de peatones.
 
 ![La tarde, con el sol en el aire](captura-tarde.jpg)
 
