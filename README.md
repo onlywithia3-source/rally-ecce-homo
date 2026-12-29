@@ -38,6 +38,7 @@ Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con tres coche
 - Versión 9.2: la entrada al puerto, después de la meta, rehecha. Las 102 casas que rodean el final tienen su planta, su forma y sus colores, según el Catastro, con sus vallas, calles, aceras y pasos de peatones.
 - Versión 9.3: al acabar tu primera vuelta el juego te pide el nick, lo guarda y manda tu tiempo a la clasificación mundial. Además, si falla la conexión, lo vuelve a intentar solo.
 - Versión 9.4: botón fijo en el menú principal para pasar a la última versión. Si ya la tienes, te lo dice. Además, gráficos «Muy bajo» para PC sin tarjeta gráfica.
+- Versión 9.5: los gráficos «Muy bajo» se ven mejor, con naranjos y setos más reales, hierba y sombras bajo los árboles.
 
 ![La tarde, con el sol en el aire](captura-tarde.jpg)
 
