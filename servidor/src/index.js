@@ -1,6 +1,6 @@
 // Clasificación mundial del Rally Ecce Homo. Guarda, por jugador y coche, solo su mejor tiempo.
 // De cada jugador solo hay un apodo y una clave al azar (guardada cifrada): ni correo, ni dirección IP.
-const COCHES = ["rally", "evo", "gt3"], MIN = 60000, MAX = 1800000;
+const COCHES = ["rally", "evo", "gt3"], MIN = 45000, TRAMO = 5000, MAX = 1800000;
 const res = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
 const hash = async s => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode("rally:" + s)))].map(b => b.toString(16).padStart(2, "0")).join("");
 export const limpia = s => typeof s === "string" ? s.normalize("NFC").replace(/[^\p{L}\p{N} ._-]/gu, "").replace(/\s+/g, " ").trim().slice(0, 16) : "";
@@ -37,7 +37,7 @@ export default {
         let d; try { d = JSON.parse(tx); } catch { return res({ error: "Datos mal escritos" }, 400); }
         const n = limpia(d?.nombre), p = d?.par;
         if (!yo || n.length < 2 || !COCHES.includes(d.coche)) return res({ error: "Faltan datos" }, 400);
-        const bien = ent(d.t, MIN, MAX) && ent(d.pena, 0, d.t - MIN) && ent(d.punta, 80, 330) && Array.isArray(p) && p.length === 3 && p.every((v, i) => ent(v, 8000 + (i ? p[i - 1] : 0), d.t - 8000 * (3 - i)));
+        const bien = ent(d.t, MIN, MAX) && ent(d.pena, 0, d.t - MIN) && ent(d.punta, 80, 330) && Array.isArray(p) && p.length === 3 && p.every((v, i) => ent(v, TRAMO + (i ? p[i - 1] : 0), d.t - TRAMO * (3 - i)));
         if (!bien) return res({ error: "Ese tiempo no es posible" }, 422);
         await prepara(env.DB);
         await env.DB.batch([
