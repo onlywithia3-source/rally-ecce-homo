@@ -4,6 +4,8 @@ Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con tres coche
 
 **[Descargar el juego (.zip, 347 MB)](https://github.com/onlywithia3-source/rally-ecce-homo/releases/latest/download/RallyEcceHomo.zip)**
 
+[![Descargas totales](https://img.shields.io/github/downloads/onlywithia3-source/rally-ecce-homo/total?label=descargas&style=for-the-badge&color=e8590c&cacheSeconds=300)](https://github.com/onlywithia3-source/rally-ecce-homo/releases)
+
 <p align="center">
   <a href="https://github.com/onlywithia3-source/rally-ecce-homo/raw/main/promo/ver.mp4"><img src="promo/portada.webp" width="300" alt="Vídeo promocional: el coche pasa por la curva de la ermita al atardecer"></a>
 </p>
