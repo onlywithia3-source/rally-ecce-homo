@@ -34,6 +34,7 @@ Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con tres coche
 - Versión 7.9: el campo rehecho: naranjos nuevos, hierbas con vinagrella amarilla, naranjas caídas, árboles grandes, setos, suelo, orillas del asfalto y postes de madera.
 - Versión 8.0: sol que se ve en el aire por la tarde, asfalto mojado con charcos en el día nublado, polvo, gravilla y hojas que saltan en las orillas, y color propio para cada hora.
 - Versión 9.0: conducción nueva en los tres coches. Las ruedas avisan antes de perder agarre y puedes recuperar el coche con contravolante, el peso se mueve al frenar y al soltar gas, el turbo empuja con retraso, y el asfalto seco, el mojado y la tierra agarran distinto. Frenan mucho más. Tus tiempos se conservan.
+- Versión 9.1: música en los menús, y el motor ya no se oye hasta que vas a correr. En «Ajustes» hay un apartado de sonido para cambiar el volumen general, la música, el motor y los efectos, también en mitad de la carrera.
 
 ![La tarde, con el sol en el aire](captura-tarde.jpg)
 
