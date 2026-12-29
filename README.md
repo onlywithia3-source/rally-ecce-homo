@@ -1,8 +1,10 @@
 # Rally Ecce Homo
 
-Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con tres coches: un rally de los 80, un rally del 2000 y un GT3. Para Windows, gratis.
+Tramo de rally de 2,5 km por el Camí de l'Ecce Homo de Burriana, con tres coches: un rally de los 80, un rally del 2000 y un GT3. Para Windows y, en beta, para móviles Android. Gratis.
 
 **[Descargar el juego (.zip, 347 MB)](https://github.com/onlywithia3-source/rally-ecce-homo/releases/latest/download/RallyEcceHomo.zip)**
+
+**[Beta para móviles Android (.apk, 262 MB)](https://github.com/onlywithia3-source/rally-ecce-homo/releases/download/movil-1/RallyEcceHomo-android.apk)** · [cómo instalarla](https://github.com/onlywithia3-source/rally-ecce-homo/releases/tag/movil-1)
 
 [![Descargas totales](https://img.shields.io/github/downloads/onlywithia3-source/rally-ecce-homo/total?label=descargas&style=for-the-badge&color=e8590c&cacheSeconds=300)](https://github.com/onlywithia3-source/rally-ecce-homo/releases)
 
